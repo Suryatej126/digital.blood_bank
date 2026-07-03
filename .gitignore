@@ -1,0 +1,40 @@
+# Dependency directories
+node_modules/
+frontend/node_modules/
+
+# Python Virtual Environments
+venv/
+backend/venv/
+.venv/
+env/
+ENV/
+python_env/
+
+# Python caching
+**/__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases and local state
+*.db
+*.sqlite
+fallback_blood_bank.db
+backend/fallback_blood_bank.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Build output
+dist/
+build/
+frontend/dist/
+frontend/build/
+
+# IDE and System files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
